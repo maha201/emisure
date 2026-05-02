@@ -1,0 +1,11 @@
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <!-- Allows forcing a lock screen -->
+        <force-lock />
+        <!-- Allows wiping data if needed -->
+        <wipe-data />
+        <!-- Optional: monitor password changes -->
+        <watch-login />
+        <limit-password />
+    </uses-policies>
+</device-admin>

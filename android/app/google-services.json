@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "265185780503",
+    "project_id": "auditing-52ff0",
+    "storage_bucket": "auditing-52ff0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:265185780503:android:c09186487c0694c2424d52",
+        "android_client_info": {
+          "package_name": "com.example.lockapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhncVkdmuEccweAq2aQEcO6xQVINKeyBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:265185780503:android:e8e68c6f7e765f6a424d52",
+        "android_client_info": {
+          "package_name": "com.example.security_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhncVkdmuEccweAq2aQEcO6xQVINKeyBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
